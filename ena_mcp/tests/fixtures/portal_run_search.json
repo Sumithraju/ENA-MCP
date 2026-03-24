@@ -1,0 +1,20 @@
+[
+    {
+        "run_accession": "ERR598944",
+        "experiment_accession": "ERX556000",
+        "instrument_platform": "ILLUMINA",
+        "instrument_model": "Illumina HiSeq 2000",
+        "library_strategy": "WGS",
+        "read_count": "172787280",
+        "base_count": "34239796554"
+    },
+    {
+        "run_accession": "ERR598946",
+        "experiment_accession": "ERX555949",
+        "instrument_platform": "ILLUMINA",
+        "instrument_model": "Illumina HiSeq 2000",
+        "library_strategy": "WGS",
+        "read_count": "114451490",
+        "base_count": "22656255966"
+    }
+]

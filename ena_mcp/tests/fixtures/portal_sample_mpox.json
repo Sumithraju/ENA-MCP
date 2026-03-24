@@ -1,0 +1,18 @@
+[
+    {
+        "sample_accession": "SAMD00834614",
+        "sample_alias": "SAMD00834614",
+        "description": "viral genome analysis of pathogens in clinical specimens from Mpox patients: MX23-021-1-P0",
+        "tax_id": "10244",
+        "scientific_name": "Monkeypox virus",
+        "country": "Japan"
+    },
+    {
+        "sample_accession": "SAMD00849939",
+        "sample_alias": "SAMD00849939",
+        "description": "viral genome analysis of pathogens in clinical specimens from Mpox patients: MX23-023-1-P0",
+        "tax_id": "10244",
+        "scientific_name": "Monkeypox virus",
+        "country": "Japan"
+    }
+]
