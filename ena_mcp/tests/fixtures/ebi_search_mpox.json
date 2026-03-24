@@ -1,0 +1,27 @@
+{
+    "hitCount": 1461,
+    "entries": [
+        {
+            "acc": "SAMEA118252051",
+            "id": "SAMEA118252051",
+            "source": "sra-sample",
+            "fields": {
+                "acc": ["SAMEA118252051"],
+                "description": ["MPOX-65"],
+                "name": [],
+                "TAXON": ["10244"]
+            }
+        },
+        {
+            "acc": "SAMEA118252052",
+            "id": "SAMEA118252052",
+            "source": "sra-sample",
+            "fields": {
+                "acc": ["SAMEA118252052"],
+                "description": ["MPOX-66"],
+                "name": [],
+                "TAXON": ["10244"]
+            }
+        }
+    ]
+}
